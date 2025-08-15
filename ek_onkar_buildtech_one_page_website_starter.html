@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ek Onkar Buildtech | Construction, Renovations, Interiors & Exteriors in Meerut</title>
+  <meta name="description" content="Ek Onkar Buildtech builds new houses, duplexes, flats, and delivers premium renovations plus interior & exterior solutions in Meerut." />
+  <meta name="keywords" content="Ek Onkar Buildtech, construction company Meerut, renovations, interiors, exteriors, duplex, flats, new house" />
+  <meta property="og:title" content="Ek Onkar Buildtech — Building Dreams, Crafting Excellence" />
+  <meta property="og:description" content="Trusted construction partner for new homes, duplexes, flats, renovations, and interior–exterior work in Meerut." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Optional: Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#0f766e;        /* Teal */
+      --brand-2:#f59e0b;      /* Amber accent */
+      --ink:#0b132b;          /* Dark text */
+      --muted:#475569;        /* Slate */
+      --bg:#ffffff;           /* White */
+      --soft:#f1f5f9;         /* Soft background */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol';color:var(--ink);background:var(--bg);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1100px,92%);margin:0 auto}
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.9);backdrop-filter: blur(8px);border-bottom:1px solid #e5e7eb}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+    .brand__logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#0ea5a3);display:grid;place-items:center;color:#fff;font-weight:800}
+    .brand__name{letter-spacing:.3px}
+    .nav__links{display:flex;gap:1rem;align-items:center}
+    .nav__links a{padding:.5rem .8rem;border-radius:10px;font-weight:600}
+    .nav__links a:hover{background:var(--soft)}
+    .nav__cta{background:var(--brand);color:#fff;padding:.55rem .9rem;border-radius:12px}
+    .nav__toggle{display:none}
+
+    /* Hero */
+    .hero{background:linear-gradient(135deg, #0f766e 0%, #115e59 60%, #0b4a46 100%);color:#fff}
+    .hero__inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:4.5rem 0}
+    .hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.14;margin:0 0 .6rem}
+    .hero p{color:#e2e8f0;margin:0 0 1.2rem}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;padding:.9rem 1.1rem;border-radius:14px;border:2px solid transparent}
+    .btn--primary{background:#fff;color:#0f766e}
+    .btn--ghost{background:transparent;border-color:#94a3b8;color:#e2e8f0}
+    .hero__badge{display:inline-block;background:rgba(255,255,255,.12);padding:.35rem .6rem;border-radius:999px;margin-bottom:.6rem;border:1px solid rgba(255,255,255,.25);font-weight:600;font-size:.85rem}
+    .hero__panel{background:#0e3e3b22;border:1px solid #134e4a55;border-radius:18px;padding:1rem}
+    .hero__list{margin:0;padding:0 0 0 1rem}
+
+    /* Sections */
+    section{padding:4rem 0;border-bottom:1px solid #e5e7eb}
+    section h2{font-size:clamp(1.4rem,2.7vw,2.1rem);margin:0 0 .3rem}
+    section p.lead{color:var(--muted);margin:0 0 1.8rem}
+
+    /* Services */
+    .grid{display:grid;gap:1.2rem}
+    .grid--3{grid-template-columns:repeat(3,1fr)}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:1.1rem;box-shadow:0 6px 18px rgba(2,6,23,0.05)}
+    .card h3{margin:.2rem 0 .2rem}
+    .pill{display:inline-block;background:var(--soft);padding:.25rem .6rem;border-radius:999px;color:#0f172a;font-weight:600;font-size:.8rem}
+
+    /* Projects */
+    .project{background:linear-gradient(120deg,#f8fafc,#eef2f7);border:1px dashed #d1d5db;border-radius:16px;padding:1rem;text-align:center;min-height:160px;display:grid;place-items:center;color:#64748b}
+
+    /* Testimonials */
+    .quote{background:#0f766e08;border:1px solid #0f766e33;padding:1rem;border-radius:16px;font-style:italic}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem}
+    .contact .box{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:1.1rem}
+    .contact ul{margin:.4rem 0 0;padding:0;list-style:none}
+    .contact li{margin:.25rem 0}
+    .contact a[href^="tel:"]{font-weight:700}
+    .cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.8rem}
+    .btn--accent{background:var(--brand-2);color:#111827}
+
+    footer{padding:2rem 0;color:#475569}
+
+    /* Mobile */
+    @media (max-width: 900px){
+      .hero__inner{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      .grid--3{grid-template-columns:1fr;}
+      .nav__links{display:none;position:absolute;right:1rem;top:60px;background:#fff;border:1px solid #e5e7eb;border-radius:12px;flex-direction:column;padding:.6rem;box-shadow:0 10px 24px rgba(2,6,23,.08)}
+      .nav__links.open{display:flex}
+      .nav__toggle{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .7rem;border:1px solid #e5e7eb;border-radius:10px;background:#fff}
+    }
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Ek Onkar Buildtech",
+    "url": "",
+    "email": "mailto:ekonkarbuildtech@gmail.com",
+    "telephone": "+91-8077949279",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1st Floor, Gaushala Market, Baghpat Gate, Near Metro Plaza",
+      "addressLocality": "Meerut",
+      "addressRegion": "UP",
+      "postalCode": "",
+      "addressCountry": "IN"
+    },
+    "areaServed": "Meerut",
+    "priceRange": "₹₹",
+    "description": "Construction company in Meerut providing new home builds, duplexes, flats, renovations, interiors and exteriors."
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Ek Onkar Buildtech Home">
+        <div class="brand__logo" aria-hidden="true">E</div>
+        <div class="brand__name">Ek Onkar Buildtech</div>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav__links').classList.toggle('open')">☰ Menu</button>
+      <nav class="nav__links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="nav__cta">Get a Free Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="Hero">
+      <div class="container hero__inner">
+        <div>
+          <span class="hero__badge">Trusted Construction Partner in Meerut</span>
+          <h1>Building Dreams, Crafting Excellence</h1>
+          <p>We design and build new houses, duplexes, and flats, and deliver premium renovations with interior–exterior solutions — on time and within budget.</p>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#contact">Get a Free Quote</a>
+            <a class="btn btn--ghost" href="#services">Explore Services</a>
+          </div>
+          <div class="hero__panel" style="margin-top:1rem">
+            <ul class="hero__list">
+              <li>✅ New Home Construction (Houses • Duplexes • Flats)</li>
+              <li>✅ Renovations & Remodeling</li>
+              <li>✅ Interiors & Exteriors</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <!-- Replace this box with your hero image -->
+          <div style="aspect-ratio:4/3;border-radius:18px;background:conic-gradient(from 90deg at 60% 40%, #134e4a, #0f766e, #0ea5a3, #134e4a);border:1px solid #134e4a55;display:grid;place-items:center;color:#e2e8f0">
+            <strong>Add your site image here</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-label="About">
+      <div class="container">
+        <h2>About Us</h2>
+        <p class="lead">At Ek Onkar Buildtech, construction is more than bricks and mortar — it’s about creating spaces that inspire and last a lifetime.</p>
+        <p>Founded with a vision to blend craftsmanship with innovation, we deliver residential and commercial projects that combine functionality, aesthetics, and durability. Guided by integrity, quality, and customer satisfaction, every project is a promise to turn your ideas into reality and your space into a statement.</p>
+      </div>
+    </section>
+
+    <section id="services" aria-label="Services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="lead">End‑to‑end construction and design solutions.</p>
+        <div class="grid grid--3">
+          <div class="card">
+            <span class="pill">New Construction</span>
+            <h3>Houses, Duplexes & Flats</h3>
+            <p>From layout to finishing, we build homes tailored to your lifestyle with modern designs and durable workmanship.</p>
+          </div>
+          <div class="card">
+            <span class="pill">Upgrades</span>
+            <h3>Renovations & Remodeling</h3>
+            <p>Transform kitchens, bathrooms, and living spaces with smart, stylish upgrades that add value and comfort.</p>
+          </div>
+          <div class="card">
+            <span class="pill">Design</span>
+            <h3>Interiors & Exteriors</h3>
+            <p>Complete interior and exterior solutions that blend functionality with elegance and long‑term durability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-label="Projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="lead">Add your project photos and descriptions here.</p>
+        <div class="grid grid--3">
+          <div class="project">Project 1 — Duplex (Add Photo)</div>
+          <div class="project">Project 2 — Flat (Add Photo)</div>
+          <div class="project">Project 3 — Renovation (Add Photo)</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" aria-label="Testimonials">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="grid">
+          <div class="quote">“Ek Onkar Buildtech turned our old house into a modern dream home. Highly recommended!” — Ravi Sharma</div>
+          <div class="quote">“Professional, reliable, and great attention to detail.” — Priya Saini</div>
+          <div class="quote">“They built my duplex exactly how I imagined it. Quality work!” — Vikas Singh</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-label="Contact">
+      <div class="container contact">
+        <div class="box">
+          <h2>Contact Us</h2>
+          <p class="lead">Let’s discuss your project. Call, WhatsApp, or email us.</p>
+          <ul>
+            <li><strong>Address:</strong> 1st Floor, Gaushala Market, Baghpat Gate, Near Metro Plaza, Meerut</li>
+            <li><strong>Phone:</strong> <a href="tel:+919897205094">Vishal — 8077949279</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+919897434241">Sachin — 9897434241</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+919897048481">Vivek — 9897048481</a></li>
+            <li><strong>Email:</strong> <a href="mailto:ekonkarbuildtech@gmail.com">ekonkarbuildtech@gmail.com</a></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="mailto:ekonkarbuildtech@gmail.com?subject=Project%20Enquiry%20-%20Ek%20Onkar%20Buildtech">Email Us</a>
+            <a class="btn btn--accent" href="https://wa.me/919897205094?text=Hi%20Ek%20Onkar%20Buildtech%2C%20I%27d%20like%20to%20discuss%20a%20project">WhatsApp Us</a>
+            <a class="btn btn--ghost" href="tel:+919897205094">Call Now</a>
+          </div>
+        </div>
+        <div class="box">
+          <h3>Quick Query</h3>
+          <form action="mailto:ekonkarbuildtech@gmail.com" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input id="name" name="Name" required style="display:block;width:100%;margin:.3rem 0 1rem;padding:.7rem;border:1px solid #cbd5e1;border-radius:10px" />
+            <label for="phone">Phone</label>
+            <input id="phone" name="Phone" required style="display:block;width:100%;margin:.3rem 0 1rem;padding:.7rem;border:1px solid #cbd5e1;border-radius:10px" />
+            <label for="msg">Message</label>
+            <textarea id="msg" name="Message" rows="4" style="display:block;width:100%;margin:.3rem 0 1rem;padding:.7rem;border:1px solid #cbd5e1;border-radius:10px"></textarea>
+            <button class="btn btn--primary" type="submit">Send Enquiry</button>
+          </form>
+          <p style="font-size:.85rem;color:#64748b;margin-top:.6rem">By submitting, you agree to be contacted about your project.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem">
+      <div>© <span id="yr"></span> Ek Onkar Buildtech. All rights reserved.</div>
+      <div><a href="#home">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
